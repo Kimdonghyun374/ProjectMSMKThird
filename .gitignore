@@ -1,0 +1,37 @@
+# Roblox 장소 파일: 외부 모듈(Part_Icles) 재배포 금지 라이선스 때문에 저장소에 올리지 않음
+*.rbxl
+*.rbxlx
+
+# MCP 설정은 컴퓨터마다 다름(Windows cmd.exe / Mac StudioMCP) → 각자 사용자 설정에 등록
+.mcp.json
+
+# 구글 드라이브 데스크톱 백업이 만드는 임시 폴더(2026-11-17)
+.tmp.driveupload/
+
+# macOS Finder 파일
+.DS_Store
+
+# 스크립트·문서가 아닌 파일은 원격에 올리지 않음(2026-11-27 사용자 지시)
+# 이미지·음원·3D 원본은 각 컴퓨터 로컬과 구글 드라이브 프로젝트별 원본 폴더에 둔다
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.psd
+*.wav
+*.ogg
+*.mp3
+*.blend
+*.blend1
+*.glb
+*.gltf
+*.fbx
+*.obj
+*.mtl
+paseo.json
+
+*.rbxm
+*.rbxmx
+.env
+.env.*
