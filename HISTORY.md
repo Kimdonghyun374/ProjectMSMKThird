@@ -3,3 +3,7 @@
 ## 2026-11-30 KST 개발 환경 초기화
 
 Windows DESKTOP-RLF93FA에서 공용 작업 문서, 제작 스킬, 로컬 MCP 설정과 PowerShell 도구를 준비했다. GitHub 원격과 Roblox Place는 미지정이다.
+
+## 2026-11-30 KST GitHub 원격 연결
+
+DESKTOP-RLF93FA에서 Kimdonghyun374/ProjectMSMKThird를 origin으로 등록했다. fetch에 성공했고 최초 동기화 전 원격 브랜치가 비어 있음을 확인했다. 대상 Roblox Place ID는 추후 지정한다.
